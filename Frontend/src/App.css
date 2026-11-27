@@ -1,3 +1,21 @@
+.navbar {
+  display: flex;
+  gap: 20px;
+  padding: 14px 20px;
+  background-color: #111111;
+}
+
+.navbar-link {
+  color: #ffffff;
+  font-weight: 500;
+  text-decoration: none;
+}
+
+.navbar-link:hover,
+.navbar-link:focus-visible {
+  color: #f87171;
+}
+
 .app-container {
   max-width: 400px;
   margin: 40px auto;
