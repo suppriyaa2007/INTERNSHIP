@@ -1,0 +1,117 @@
+.app-container {
+  max-width: 400px;
+  margin: 40px auto;
+  padding: 0 16px;
+  background-color: #ffffff;
+}
+
+.register-section {
+  background-color: #ffffff;
+}
+
+.register-heading {
+  font-size: 24px;
+  font-weight: 600;
+  margin: 0 0 20px 0;
+  color: #111111;
+}
+
+.register-form {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.form-field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.ui-label {
+  font-size: 14px;
+  font-weight: 500;
+  color: #111111;
+}
+
+.ui-input {
+  width: 100%;
+  padding: 8px 10px;
+  font-size: 14px;
+  color: #111111;
+  background-color: #ffffff;
+  border: 1px solid #d1d5db;
+  border-radius: 4px;
+  outline: none;
+}
+
+.ui-input:focus {
+  border-color: #111111;
+}
+
+.ui-button {
+  padding: 9px 16px;
+  font-size: 14px;
+  font-weight: 500;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.ui-button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.btn-black {
+  background-color: #000000;
+  color: #ffffff;
+  border: 1px solid #000000;
+}
+
+.btn-red {
+  background-color: #dc2626;
+  color: #ffffff;
+  border: 1px solid #dc2626;
+}
+
+.btn-simple {
+  background-color: #ffffff;
+  color: #111111;
+  border: 1px solid #d1d5db;
+}
+
+.submit-button {
+  margin-top: 4px;
+  align-self: flex-start;
+}
+
+.form-message {
+  margin: 12px 0 0 0;
+  font-size: 14px;
+}
+
+.form-message.success {
+  color: #15803d;
+}
+
+.form-message.error {
+  color: #dc2626;
+}
+
+.counter-section {
+  margin-top: 32px;
+  background-color: #ffffff;
+}
+
+.count-value {
+  font-size: 18px;
+  font-weight: 500;
+  margin: 0 0 12px 0;
+  color: #111111;
+}
+
+.counter-buttons {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
